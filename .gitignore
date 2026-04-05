@@ -1,0 +1,17 @@
+# Dataset & outputs
+data/raw/
+outputs/
+*.csv
+*.zip
+
+# Cache
+__pycache__/
+.ipynb_checkpoints/
+
+# OS & env
+.env
+*.key
+venv/
+.venv/
+.DS_Store
+Thumbs.db
